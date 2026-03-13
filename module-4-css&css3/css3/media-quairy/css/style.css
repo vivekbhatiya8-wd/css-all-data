@@ -1,0 +1,93 @@
+body
+{
+    background-color: #0d1f31;
+}
+img
+{
+    width: 80%;
+    align-items: center;
+    margin-left: 52%;
+    margin: center;
+    animation: 2s ease infinite bounce ;
+}
+fieldset
+{
+    width: 25%;
+    align-items: center;
+    margin-left: 35%;
+    height: 80vh;
+    border-radius: 5%;
+    border: 1px solid#16333b;
+    box-shadow: 4px 3px 4px 2px#394550 ;
+    background-color: #112232;
+    
+}
+.container{
+    text-align:center;
+}
+
+button{
+    margin-top: 5%;
+    width:170px;
+    height: 49px;
+    border: none;
+    border-radius:25px;
+    font-size:16px;
+    background-color:#172537 ;
+    gap: unset;
+}
+.signin
+{
+    background-color: #42d979;
+}
+.signup
+{
+    color: white;
+}
+.input-box
+{
+    width:85%;
+    height:30px; ;
+    padding:14px;
+    margin:0%;
+    margin-left: 4%;
+    margin-top: 7%;
+    border-radius:15px;
+    border:none;
+    background:#1f334d;
+    box-shadow: 0.3px 0.2px   cornsilk;
+    
+}
+.input-box hover
+{
+    background:#35c66a;
+    color:#000;
+}
+
+.btn
+{
+    width: 90%;
+    margin-top: 6%;
+    justify-content: center;
+    margin-left: 25%;
+}
+.icons{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+}
+
+.icons div{
+    width:45px;
+    height:45px;
+    margin-top: 5%;
+    border-radius:10px;
+    background:#1b3552;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    cursor:pointer;
+    animation: 2s ease alternate heartBeat  ;
+    
+}

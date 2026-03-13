@@ -1,0 +1,68 @@
+body
+{
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+    background: linear-gradient(rgba(59, 59, 249, 0.888)),rgba(0,0,256,0.7) url(https://media.istockphoto.com/id/601158224/photo/aerial-view-of-a-downtown-la-at-sunset.jpg?s=612x612&w=0&k=20&c=V36E4qOGijXZzhlLYqWgw0zoGCtD7Cv4WKDq6SwWG5U=)no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+#header
+{
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+#header img
+{
+    float: right;
+    height: 80px;
+    width: 80px;
+    padding:50px;
+}
+#content
+{
+    width: 60%;
+    height: auto;
+    margin: auto;
+    margin-top: 5%;
+    text-align: center;
+}
+#content h1
+{
+    font-size: 80px;
+    font-weight: bolder;
+    color: rgb(50, 34, 34);
+    margin-top: 20%;
+}
+#content h3,h4
+{
+    color: rgb(222, 235, 235);
+    text-transform: capitalize;
+    line-height: 1.8;
+}
+
+#content h4
+{
+    
+    margin-top: 10%;
+}
+#content p
+{
+    text-align: center;
+    font-size: 45px;
+    color: rgb(255, 0, 0);
+    animation: 2s ease infinite fadeInDown;
+}
+.content-box1
+{
+    width: 80%;
+    height: auto;
+    margin: auto;
+}
+.content-box1 h1
+{
+    font-size: 40px;
+}
